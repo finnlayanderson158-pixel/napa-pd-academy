@@ -77,12 +77,13 @@
   #splash .credit {
     font-family: 'Source Serif 4', Georgia, serif;
     font-style: italic;
-    font-size: clamp(15px, 3.4vw, 19px);
+    font-size: clamp(16px, 3.6vw, 20px);
     color: #c3cadb;
   }
   #splash .credit b {
     font-style: normal;
     font-weight: 600;
+    font-size: clamp(19px, 4.4vw, 25px);
     color: var(--gold-soft);
   }
   #splash .bar {
@@ -321,11 +322,23 @@
     border-top: 1px solid var(--rule);
     text-align: center;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 10.5px;
-    letter-spacing: 0.1em;
+    font-size: 11px;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--text-faint);
   }
+  footer .names {
+    display: block;
+    margin-top: 4px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: none;
+    color: var(--ink-2);
+  }
+  footer .names b { color: var(--gold); font-weight: 600; }
+  footer .names .amp { color: var(--text-faint); font-family: 'Source Serif 4', serif; font-style: italic; margin: 0 4px; }
 
   /* ---------- TOAST ---------- */
   .toast {
@@ -354,8 +367,8 @@
   .toast .msg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
   @media (max-width: 640px) {
-    body { padding: 20px 0 48px; }
-    .sheet { border-radius: 0; }
+    body { padding: 0 0 40px; }
+    .sheet { max-width: none; border-radius: 0; box-shadow: none; }
     .masthead { padding: 30px 20px 24px; }
     .masthead h1 { font-size: 28px; }
     .groups { padding: 4px 14px 4px; }
@@ -397,7 +410,7 @@
 
   <div class="groups" id="groups"></div>
 
-  <footer>Created by Finnlay Anderson &amp; Rai Saab</footer>
+  <footer>Created by<span class="names"><b>Finnlay Anderson</b><span class="amp">&amp;</span><b>Rai Saab</b></span></footer>
 </div>
 
 <div class="toast" id="toast"><span class="mark">✓</span><span class="msg" id="toastMsg"></span></div>

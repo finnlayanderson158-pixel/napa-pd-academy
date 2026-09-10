@@ -367,11 +367,12 @@
   .toast .msg { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
   @media (max-width: 640px) {
-    body { padding: 0 0 40px; }
-    .sheet { max-width: none; border-radius: 0; box-shadow: none; }
+    body { padding: 0; background: var(--paper); background-image: none; }
+    .sheet { max-width: none; margin: 0; border-radius: 0; box-shadow: none; }
     .masthead { padding: 30px 20px 24px; }
     .masthead h1 { font-size: 28px; }
     .groups { padding: 4px 14px 4px; }
+    footer { margin-left: 0; margin-right: 0; }
     .row { padding: 9px 11px; }
     .row .text { font-size: 13.5px; }
   }
